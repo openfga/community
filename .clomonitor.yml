@@ -1,0 +1,8 @@
+# Agent readiness information
+agentReadiness:
+  # URL of the documentation site to analyze with AFDocs
+  #
+  # CLOMonitor uses the repository's GitHub homepage URL by default. If the
+  # documentation that agents should read is hosted elsewhere, this url can be
+  # set to run the agent readiness checks against that location.
+  url: https://openfga.dev
