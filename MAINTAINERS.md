@@ -24,7 +24,7 @@ The current Maintainers Group for the OpenFGA Project consists of:
 | Sergiu Githea                    | <sergiu.githea@okta.com>                   | @sergiught       | Okta         | cli                             | 2026-02-25 |  
 | Shashwat Agrawal                 | <shashwat.agrawal@okta.com>                | @cluelessno1     | Okta         | sdks, cli                       | 2026-10-13 |
 | Sibiraj Subashchandran           | <sibiraj.subashchandran@okta.com>          | @sibiraj-s       | Okta         | sdks, cli                       | 2026-12-16 |
-| Siddhant Khare                   | <siddhant.khare@okta.com>                  | @Siddhant-K-code | Okta         | cli, sdks                       | 2026-02-25 |
+| Siddhant Khare                   | <siddhantkhare2694@gmail.com>                  | @Siddhant-K-code | Okta         | cli, sdks                       | 2026-02-25 |
 | Steve Hobbs                      | <steve.hobbs@okta.com>                     | @stevehobbsdev   | Okta         | cli                             | 2026-02-25 | 
 | Talent Zeng                      | <talent.zeng@okta.com>                     | @ttrzeng         | Okta         | openfga.dev                     | 2026-02-25 |  
 | Tyler Nix                        | <tyler.nix@okta.com>                       | @tylernix        | Okta         | openfga.dev                     | 2026-02-25 |  
